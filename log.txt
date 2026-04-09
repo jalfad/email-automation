@@ -1,0 +1,3 @@
+2026-04-08 14:56:39 - Script started
+2026-04-08 14:58:52 - Script started
+2026-04-08 14:59:06 - Email sent with attachment!
