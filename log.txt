@@ -1,3 +1,9 @@
 2026-04-08 14:56:39 - Script started
 2026-04-08 14:58:52 - Script started
 2026-04-08 14:59:06 - Email sent with attachment!
+2026-04-10 15:38:10 - Script started
+2026-04-10 15:38:17 - Email sent with attachment!
+2026-04-10 15:40:28 - Script started
+2026-04-10 15:40:34 - Email sent with attachment!
+2026-04-13 08:57:59 - Script started
+2026-04-13 08:58:06 - Email sent with attachment!
