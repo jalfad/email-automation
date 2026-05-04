@@ -1,4 +1,10 @@
+#Environment
 .env
+#Windows system file
+desktop.ini
+
+#Python cache
 __pycache__/
-*pyc
+*.pyc
+#VS Code
 .vscode/
